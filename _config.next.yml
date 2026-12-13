@@ -42,6 +42,13 @@ post_meta:
 # 图片点击放大
 fancybox: true
 
+# Mermaid 流程图（文章里用 {% raw %}{% mermaid %}...{% endmermaid %}{% endraw %} 包裹）
+mermaid:
+  enable: true
+  theme:
+    light: default
+    dark: dark
+
 codeblock:
   copy_button:
     enable: true
